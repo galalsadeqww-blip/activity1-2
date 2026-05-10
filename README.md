@@ -1,16 +1,53 @@
-# activaty_12
+#  النشاط الاول 🛍️ واجهة متجر Flutter
 
-A new Flutter project.
+تطبيق واجهة مستخدم حديث ومميز باستخدام Flutter لمحاكاة متجر إلكتروني بسيط.  
+يعرض التطبيق تنقل بين عدة شاشات، وقائمة منتجات، وصفحة تفاصيل المنتج بتصميم عصري وجذاب.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ المميزات
 
-A few resources to get you started if this is your first Flutter project:
+- 🏠 شاشة رئيسية بتصميم متدرج (Gradient)
+- 📦 قائمة منتجات بتصميم بطاقات حديث
+- 🖼️ صفحة تفاصيل المنتج مع عرض الصورة
+- ❤️ إضافة للمفضلة مع رسالة تأكيد (SnackBar)
+- 🔄 تنقل سلس بين الشاشات
+- 🎨 تصميم عصري باستخدام Material Design
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📱 شرح الشاشات
+
+### 🏠 الشاشة الرئيسية
+- تصميم خلفية متدرج جميل
+- أزرار للانتقال إلى باقي الشاشات
+
+### 📦 شاشة المنتجات
+- عرض قائمة منتجات بشكل بطاقات
+- صورة + اسم المنتج
+- عند الضغط يتم فتح صفحة التفاصيل
+
+### 🖼️ شاشة تفاصيل المنتج
+- عرض صورة كبيرة للمنتج
+- اسم المنتج
+- زر "إضافة إلى المفضلة" مع رسالة تأكيد
+
+---
+
+## 📸 لقطات الشاشة
+
+
+
+### الشاشة الرئيسية
+![Home Screen](screenshots/home.png)
+
+### شاشة المنتجات
+![Products Screen](screenshots/products.png)
+
+### شاشة التفاصيل
+![Product Details](screenshots/details.png)
+
+### 2شاشة التفاصيل
+![Product Details](screenshots/detailsf.png)
+
+--

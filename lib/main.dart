@@ -261,7 +261,7 @@ class ProductDetailsScreen extends StatelessWidget {
 
               ElevatedButton.icon(
                 icon: Icon(Icons.favorite),
-                label: Text("Add to Favorites"),
+                label: Text("اضافة للمفضلة"),
                 style: ElevatedButton.styleFrom(
                   backgroundColor: const Color.fromARGB(255, 183, 149, 241),
                   padding: EdgeInsets.symmetric(horizontal: 25, vertical: 12),
@@ -270,7 +270,7 @@ class ProductDetailsScreen extends StatelessWidget {
                   ),
                 ),
                 onPressed: () {
-                  Navigator.pop(context, "$name added to favorites ❤️");
+                  Navigator.pop(context, "$name تم الاضافة للمفضلة بنجاح ❤️");
                 },
               ),
             ],
